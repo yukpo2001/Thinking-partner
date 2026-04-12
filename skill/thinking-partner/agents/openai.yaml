@@ -1,0 +1,7 @@
+interface:
+  display_name: "Thinking Partner"
+  short_description: "Think through a fuzzy question, concern, or decision in Korean with calm structure and better questions."
+  icon_small: "./assets/thinking-partner-small.svg"
+  icon_large: "./assets/thinking-partner-large.svg"
+  brand_color: "#2F6F5E"
+  default_prompt: "Use $thinking-partner to help me untangle a fuzzy question in Korean before I decide what to do."
