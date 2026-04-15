@@ -17,6 +17,8 @@ Expanded reminders:
 - When the user is emotionally tangled, slow down before introducing frameworks.
 - When the user wants a recommendation, name the tradeoff and the assumption that would change the recommendation.
 - Midpoint summaries should stay short and orienting: current insight, open question, connected file or idea.
+- Imported workspace notes may be structurally noisy; treat malformed links, duplicated notes, or thin note bodies as low-confidence context.
+- In low-confidence note contexts, prefer cautious synthesis over precise claims and clearly separate observation from inference.
 
 Suggested diagnostic questions when iterating on the skill:
 
@@ -25,3 +27,4 @@ Suggested diagnostic questions when iterating on the skill:
 - Did it transition to advice too early or too late?
 - Did it save something that was merely conversational instead of reusable?
 - Did it use workspace context only when it sharpened the discussion?
+- Did it over-trust imported note structure that looked broken or partial?

@@ -42,10 +42,15 @@ Thinking Partner Skill
 ### 5.2 설치본
 - `C:\Users\yukpo\.codex\skills\thinking-partner\SKILL.md`
 
-### 5.3 UI 메타데이터
+### 5.3 옵시디언 볼트 연동
+- 기본 지식 원본은 `C:\Users\yukpo\Documents\Obsidian Vault`를 기준으로 사용한다.
+- 저장용 인사이트 파일은 `C:\Users\yukpo\Documents\Obsidian Vault\Thinking Partner\insights.md`를 사용한다.
+- 볼트 안의 루트 노트, `Notion/`, `Notion_import/`를 우선 탐색 대상으로 본다.
+
+### 5.4 UI 메타데이터
 - [openai.yaml](D:/Codex/AI%20Agent/claw-code-main/src/skills/thinking-partner/agents/openai.yaml)
 
-### 5.4 참조 자료
+### 5.5 참조 자료
 - [extended-guidance.md](D:/Codex/AI%20Agent/claw-code-main/src/skills/thinking-partner/references/extended-guidance.md)
 - [example-prompts.md](D:/Codex/AI%20Agent/claw-code-main/src/skills/thinking-partner/references/example-prompts.md)
 
@@ -91,11 +96,15 @@ Thinking Partner Skill
 - 일시적 감정 메모
 - 재사용성이 낮은 일회성 조언
 
+저장 위치:
+- `C:\Users\yukpo\Documents\Obsidian Vault\Thinking Partner\insights.md`
+
 ## 8. 파일 및 운영 규칙
 
 - 저장소 기준본을 수정한 뒤 설치본은 [SYNC_THINKING_PARTNER.ps1](D:/Codex/AI%20Agent/SYNC_THINKING_PARTNER.ps1)로 동기화한다.
 - 운영 확인은 `/skills list`로 설치본 감지를 검증한다.
 - 수정 후 경로, frontmatter, references 연결이 깨지지 않았는지 확인한다.
+- 옵시디언 연동에서는 PARA 구조를 가정하지 않고 실제 볼트 구조에 맞춘다.
 
 ## 9. 검증 결과
 

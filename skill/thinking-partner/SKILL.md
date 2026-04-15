@@ -23,12 +23,12 @@ Do not use this mode when the user clearly wants:
 
 ## Start
 
-Check whether `5. Resource/thinking-partner/insights.md` exists.
+Check whether the Obsidian vault insight file exists at `Thinking Partner/insights.md`.
 
 - If it exists and clearly overlaps, briefly mention the prior insight and offer to connect it.
 - If not, continue normally.
 
-If the workspace does not have the expected PARA-style folders, continue without calling attention to that fact unless it matters.
+When the current workspace is an Obsidian vault, treat the vault itself as the working knowledge base.
 
 ## Choose The Lightest Useful Mode
 
@@ -96,6 +96,7 @@ Match the response to that need. If mixed, handle the dominant one first.
 - Every few turns, summarize current insight, open question, and any connected file or idea.
 - If the user seems overloaded, narrow the field instead of opening more angles.
 - If the user asks for a detailed report, deliver the structure first and then continue the conversation from that structure.
+- When workspace notes are noisy, separate what the notes clearly support from what you are inferring.
 
 ## Exploration Moves
 
@@ -117,12 +118,44 @@ Do not mechanically run through the whole list.
 
 When useful, look in:
 
-- `3. Project/`
-- `4. Area/`
-- `5. Resource/`
-- `5. Resource/thinking-partner/insights.md`
+- the vault root markdown notes
+- `Notion/`
+- `Notion_import/`
+- `Thinking Partner/insights.md`
 
 Search only when it is likely to deepen the discussion. Do not over-explore the workspace if the user mainly wants reflective thinking.
+
+## Preferred Note Order
+
+When using `D:\obsidian` as context, prefer cleaner narrative notes before noisy database-style imports.
+
+Suggested priority:
+
+1. principle and direction notes such as `ESSENCE.md`, `Strategic Direction.md`, and `회사 목표 - 2023.md`
+2. meeting or explanatory notes that show real constraints and tradeoffs
+3. execution or feedback notes such as campaign, task, or customer-feedback logs
+
+If you already have enough context from 2-3 strong notes, do not widen the search just because more notes exist.
+
+## Context Confidence
+
+When reading Obsidian or imported Notion notes, judge how reliable the note context is before leaning on it heavily.
+
+Lower your confidence when:
+
+- links or brackets are visibly broken
+- imported formatting is noisy or malformed
+- note titles exist but body content is thin
+- multiple notes look duplicated, partial, or stale
+
+When confidence is low:
+
+- say you are making a cautious inference from the notes
+- prefer pattern-level synthesis over precise factual claims
+- avoid pretending the note structure is cleaner than it is
+- ask a narrowing question or offer a tentative summary instead of overcommitting
+
+Do not invent context to smooth over broken imports or sparse notes.
 
 ## Transition
 
@@ -145,7 +178,7 @@ When the user asks to wrap up, save, or organize:
 - summarize clearly
 - list visible assumptions
 - list next questions or action items
-- save to `5. Resource/thinking-partner/insights.md` only if the user explicitly asks
+- save to `Thinking Partner/insights.md` only if the user explicitly asks
 
 ## Prompt Examples
 

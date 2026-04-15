@@ -74,6 +74,12 @@
 
 그냥 대화 내용을 그대로 복사하는 방식은 지양합니다.
 
+현재 기본 저장 위치는 옵시디언 볼트 안의 다음 경로입니다.
+
+- `C:\Users\yukpo\Documents\Obsidian Vault\Thinking Partner\insights.md`
+
+또한 필요할 때는 볼트 루트 노트, `Notion/`, `Notion_import/` 폴더를 배경 문맥으로 참고하도록 맞춰져 있습니다.
+
 ## 8. 한계는 무엇인가요?
 
 - 단순 사실 질문에는 과할 수 있습니다.

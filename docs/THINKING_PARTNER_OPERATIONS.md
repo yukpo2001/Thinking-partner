@@ -10,6 +10,21 @@ Installed runtime skill:
 
 - `C:\Users\yukpo\.codex\skills\thinking-partner\SKILL.md`
 
+Obsidian vault integration:
+
+- `C:\Users\yukpo\Documents\Obsidian Vault`
+- `C:\Users\yukpo\Documents\Obsidian Vault\Thinking Partner\insights.md`
+
+Preferred `D:\obsidian` context order:
+
+1. principle and direction notes such as `ESSENCE.md`, `Strategic Direction.md`, `회사 목표 - 2023.md`
+2. meeting or explanatory notes that show real constraints
+3. execution or feedback notes used as supporting detail
+
+Reference guide:
+
+- `D:\Codex\AI Agent\THINKING_PARTNER_OBSIDIAN_CONTEXT_GUIDE.md`
+
 Sync command:
 
 ```powershell
