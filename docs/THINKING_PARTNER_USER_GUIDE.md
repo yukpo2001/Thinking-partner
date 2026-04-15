@@ -1,4 +1,4 @@
-# Thinking Partner 일반 사용 설명서
+﻿# Thinking Partner 일반 사용 설명서
 
 ## 1. 이 스킬은 무엇인가요?
 

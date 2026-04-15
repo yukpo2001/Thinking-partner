@@ -1,4 +1,4 @@
----
+﻿---
 name: thinking-partner
 description: Explore ideas, decisions, and fuzzy problems in Korean when the user wants a thought partner rather than an immediate solution.
 ---

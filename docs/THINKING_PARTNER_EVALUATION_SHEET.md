@@ -1,4 +1,4 @@
-# Thinking Partner Evaluation Sheet
+﻿# Thinking Partner Evaluation Sheet
 
 Use this sheet to evaluate whether the `thinking-partner` skill behaves like a real thinking partner rather than a generic advisor.
 

@@ -1,4 +1,4 @@
-# Thinking Partner Test Results: Round 2
+﻿# Thinking Partner Test Results: Round 2
 
 Test basis:
 

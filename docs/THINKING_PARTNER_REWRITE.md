@@ -1,4 +1,4 @@
----
+﻿---
 name: thinking-partner
 description: Explore ideas, decisions, and fuzzy problems in Korean when the user wants a thought partner rather than an immediate solution. Use for phrases like "같이 생각해줘", "고민이 있어", "생각 파트너", "탐색해보자", or "정리해줘".
 ---

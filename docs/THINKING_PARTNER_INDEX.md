@@ -1,4 +1,4 @@
-# Thinking Partner Versions
+﻿# Thinking Partner Versions
 
 Recommended primary file in the repository: [SKILL.md](D:/Codex/AI%20Agent/claw-code-main/src/skills/thinking-partner/SKILL.md)
 

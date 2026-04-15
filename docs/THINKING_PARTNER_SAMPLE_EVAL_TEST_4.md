@@ -1,4 +1,4 @@
-# Thinking Partner Sample Evaluation: Test 4
+﻿# Thinking Partner Sample Evaluation: Test 4
 
 This sample covers midpoint summary quality.
 

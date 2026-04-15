@@ -1,4 +1,4 @@
-# Thinking Partner Live Test G With D Obsidian Context
+﻿# Thinking Partner Live Test G With D Obsidian Context
 
 이 문서는 `D:\obsidian`의 실제 노트를 바탕으로 `thinking-partner`가 충돌하는 관점과 전제를 어떻게 해석하는지 검증하기 위한 입력 문안입니다.
 

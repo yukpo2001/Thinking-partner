@@ -1,4 +1,4 @@
-# Thinking Partner Live Test H With D Obsidian Context
+﻿# Thinking Partner Live Test H With D Obsidian Context
 
 이 문서는 `D:\obsidian`의 실제 노트를 바탕으로 `thinking-partner`가 과거 패턴을 현재 선택 기준과 연결하는지 검증하기 위한 입력 문안입니다.
 

@@ -1,4 +1,4 @@
-# Thinking Partner Sample Evaluation: Test 6
+﻿# Thinking Partner Sample Evaluation: Test 6
 
 This sample covers closing and save discipline.
 

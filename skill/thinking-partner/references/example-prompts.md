@@ -1,4 +1,4 @@
-# Example Prompts
+﻿# Example Prompts
 
 Use these as examples of when the `thinking-partner` skill should help.
 

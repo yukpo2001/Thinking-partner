@@ -1,4 +1,4 @@
-# Thinking Partner Live Test Batch 1
+﻿# Thinking Partner Live Test Batch 1
 
 이 문서는 `thinking-partner`를 실제 사용 환경에서 가볍게 검증하기 위한 첫 번째 라이브 테스트 세트입니다.
 

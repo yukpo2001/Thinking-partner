@@ -1,4 +1,4 @@
-This file preserves the expanded operating guidance for the `thinking-partner` skill.
+﻿This file preserves the expanded operating guidance for the `thinking-partner` skill.
 
 Use it when revising the skill, reviewing prompt behavior, or needing a fuller rationale than the main `SKILL.md` should carry.
 

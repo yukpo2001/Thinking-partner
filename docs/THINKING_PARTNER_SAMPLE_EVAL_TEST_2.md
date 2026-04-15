@@ -1,4 +1,4 @@
-# Thinking Partner Sample Evaluation: Test 2
+﻿# Thinking Partner Sample Evaluation: Test 2
 
 This is a sample filled evaluation for the Round 1 analysis-first prompt.
 

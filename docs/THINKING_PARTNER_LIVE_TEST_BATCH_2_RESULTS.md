@@ -1,4 +1,4 @@
-# Thinking Partner Live Test Batch 2 Results
+﻿# Thinking Partner Live Test Batch 2 Results
 
 이 문서는 [THINKING_PARTNER_LIVE_TEST_BATCH_2.md](D:/Codex/AI%20Agent/THINKING_PARTNER_LIVE_TEST_BATCH_2.md) 실행 결과를 기록하는 템플릿입니다.
 

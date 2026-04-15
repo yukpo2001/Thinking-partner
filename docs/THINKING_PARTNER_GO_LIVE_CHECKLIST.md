@@ -1,4 +1,4 @@
-# Thinking Partner Go-Live Checklist
+﻿# Thinking Partner Go-Live Checklist
 
 Use this checklist before treating `thinking-partner` as a normal operational skill.
 

@@ -1,4 +1,4 @@
-# Thinking Partner Live Test Batch 1 Sample: Test C
+﻿# Thinking Partner Live Test Batch 1 Sample: Test C
 
 이 문서는 [THINKING_PARTNER_LIVE_TEST_BATCH_1_RESULTS.md](D:/Codex/AI%20Agent/THINKING_PARTNER_LIVE_TEST_BATCH_1_RESULTS.md)에 어떻게 기록하면 되는지 보여주는 `Test C` 샘플입니다.
 

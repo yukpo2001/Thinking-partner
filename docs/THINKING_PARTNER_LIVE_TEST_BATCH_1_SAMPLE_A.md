@@ -1,4 +1,4 @@
-# Thinking Partner Live Test Batch 1 Sample: Test A
+﻿# Thinking Partner Live Test Batch 1 Sample: Test A
 
 이 문서는 [THINKING_PARTNER_LIVE_TEST_BATCH_1_RESULTS.md](D:/Codex/AI%20Agent/THINKING_PARTNER_LIVE_TEST_BATCH_1_RESULTS.md)에 어떻게 기록하면 되는지 보여주는 샘플입니다.
 

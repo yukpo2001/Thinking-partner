@@ -1,4 +1,4 @@
-# Thinking Partner Live Test Batch 2
+﻿# Thinking Partner Live Test Batch 2
 
 이 문서는 `thinking-partner`의 깊은 옵시디언 문맥 활용 능력을 검증하기 위한 두 번째 라이브 테스트 배치입니다.
 

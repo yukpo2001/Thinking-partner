@@ -1,4 +1,4 @@
----
+﻿---
 name: thinking-partner
 description: Explore fuzzy topics and decisions in Korean before jumping to solutions.
 ---

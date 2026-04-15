@@ -1,4 +1,4 @@
----
+﻿---
 name: thinking-partner
 description: Explore fuzzy topics, decisions, and reflective conversations in Korean before jumping to solutions. Use when the user wants a thought partner, asks to think together, sort out a concern, untangle a question, or structure a still-unclear issue.
 ---

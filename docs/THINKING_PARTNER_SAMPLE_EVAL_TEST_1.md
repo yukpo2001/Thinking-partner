@@ -1,4 +1,4 @@
-# Thinking Partner Sample Evaluation: Test 1
+﻿# Thinking Partner Sample Evaluation: Test 1
 
 This is a sample filled evaluation for the Round 1 framing prompt.
 

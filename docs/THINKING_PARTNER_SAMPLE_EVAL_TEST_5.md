@@ -1,4 +1,4 @@
-# Thinking Partner Sample Evaluation: Test 5
+﻿# Thinking Partner Sample Evaluation: Test 5
 
 This sample covers transition from exploration to synthesis.
 

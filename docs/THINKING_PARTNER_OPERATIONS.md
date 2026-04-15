@@ -1,4 +1,4 @@
-# Thinking Partner Operations
+﻿# Thinking Partner Operations
 
 ## Install Summary
 

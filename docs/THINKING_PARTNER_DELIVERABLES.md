@@ -1,4 +1,4 @@
-# Thinking Partner Deliverables
+﻿# Thinking Partner Deliverables
 
 `thinking-partner` 스킬과 관련된 현재 산출물 목록입니다.
 

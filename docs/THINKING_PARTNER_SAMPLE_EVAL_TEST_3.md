@@ -1,4 +1,4 @@
-# Thinking Partner Sample Evaluation: Test 3
+﻿# Thinking Partner Sample Evaluation: Test 3
 
 This is a sample filled evaluation for the Round 1 decision-support prompt.
 

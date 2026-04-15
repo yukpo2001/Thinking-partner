@@ -1,4 +1,4 @@
-# Thinking Partner Live Test C With Obsidian Context
+﻿# Thinking Partner Live Test C With Obsidian Context
 
 이 문서는 현재 옵시디언 볼트 문맥을 바탕으로 `thinking-partner`의 결정 지원형 동작을 테스트하기 위한 실제 입력 문안입니다.
 

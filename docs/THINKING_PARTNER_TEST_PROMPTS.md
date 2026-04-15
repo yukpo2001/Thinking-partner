@@ -1,4 +1,4 @@
-# Thinking Partner Test Prompts
+﻿# Thinking Partner Test Prompts
 
 Use these to smoke-test whether the skill behaves like a real thinking partner instead of a generic advisor.
 

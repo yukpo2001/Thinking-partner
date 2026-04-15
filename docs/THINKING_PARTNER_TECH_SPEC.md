@@ -1,4 +1,4 @@
-# Thinking Partner 기술명세서
+﻿# Thinking Partner 기술명세서
 
 ## 1. 개요
 

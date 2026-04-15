@@ -1,4 +1,4 @@
-# Thinking Partner Test Round 2
+﻿# Thinking Partner Test Round 2
 
 This round tests multi-turn behavior rather than first-turn quality.
 

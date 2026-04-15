@@ -1,4 +1,4 @@
-# Thinking Partner Test Round 1
+﻿# Thinking Partner Test Round 1
 
 This is the first practical test bundle for the `thinking-partner` skill.
 

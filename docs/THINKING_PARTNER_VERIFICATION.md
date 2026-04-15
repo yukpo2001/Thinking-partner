@@ -1,4 +1,4 @@
-# Thinking Partner Verification
+﻿# Thinking Partner Verification
 
 ## Current Status
 

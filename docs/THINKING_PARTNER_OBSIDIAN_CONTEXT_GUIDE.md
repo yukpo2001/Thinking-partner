@@ -1,4 +1,4 @@
-# Thinking Partner Obsidian Context Guide
+﻿# Thinking Partner Obsidian Context Guide
 
 ## 목적
 
