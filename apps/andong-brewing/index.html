@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andong Brewing Planner</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Monthly Brewing Operations</p>
+        <h1>Andong Brewing Planner</h1>
+        <p class="hero-text">양조 정리 데이터를 기준으로 생산, 발주, 원가, 마진 흐름을 한 화면에서 확인하는 운영 앱입니다.</p>
+      </div>
+      <div class="hero-actions">
+        <label class="field">
+          <span>거래처</span>
+          <input id="clientName" type="text" placeholder="안동맥주">
+        </label>
+        <label class="field">
+          <span>정리 월</span>
+          <input id="monthLabel" type="month">
+        </label>
+        <div class="action-row">
+          <button id="addRowButton" type="button">품목 추가</button>
+          <button id="loadSampleButton" type="button" class="secondary">9월 샘플 불러오기</button>
+          <button id="resetButton" type="button" class="secondary">초기화</button>
+          <button id="saveButton" type="button" class="secondary">로컬 저장</button>
+          <button id="saveSnapshotButton" type="button" class="secondary">스냅샷 저장</button>
+          <button id="sortMarginButton" type="button" class="secondary">마진순 정렬</button>
+          <button id="downloadButton" type="button" class="secondary">JSON 내보내기</button>
+          <label class="import-button">
+            XLSX 불러오기
+            <input id="xlsxImportInput" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
+          </label>
+          <label class="import-button">
+            JSON 불러오기
+            <input id="importInput" type="file" accept="application/json">
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <section class="summary-grid" id="summaryGrid"></section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <p class="panel-eyebrow">Line Items</p>
+          <h2>품목별 입력 및 계산</h2>
+        </div>
+        <div class="table-tools">
+          <p class="panel-note">발주 수량과 단가를 입력하면 생산량, 매출, 원가, 마진을 자동 계산합니다.</p>
+          <label class="field compact">
+            <span>품목 검색</span>
+            <input id="searchInput" type="text" placeholder="극야, 필스, 보리울">
+          </label>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>품목</th>
+              <th>배치</th>
+              <th>원가 케그</th>
+              <th>원가 병</th>
+              <th>원가 캔</th>
+              <th>도매 케그</th>
+              <th>도매 병</th>
+              <th>도매 캔</th>
+              <th>직납 케그</th>
+              <th>직납 병</th>
+              <th>직납 캔</th>
+              <th>도매 케그 수량</th>
+              <th>도매 병 수량</th>
+              <th>도매 캔 수량</th>
+              <th>직납 케그 수량</th>
+              <th>직납 병 수량</th>
+              <th>직납 캔 수량</th>
+              <th>생산량</th>
+              <th>총원가</th>
+              <th>총매출</th>
+              <th>패키지 마진</th>
+              <th>최종 마진</th>
+              <th>비고</th>
+              <th></th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="itemsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="insight-grid">
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Highlights</p>
+            <h2>상위 마진 품목</h2>
+          </div>
+        </div>
+        <div id="topItems" class="stack-list"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Alerts</p>
+            <h2>주의 품목</h2>
+          </div>
+        </div>
+        <div id="riskItems" class="stack-list"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Package Mix</p>
+            <h2>패키지별 생산 합계</h2>
+          </div>
+        </div>
+        <div id="packageTotals" class="package-totals"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Snapshots</p>
+            <h2>저장한 스냅샷</h2>
+          </div>
+        </div>
+        <div id="snapshotList" class="stack-list"></div>
+      </article>
+    </section>
+
+    <section class="insight-grid">
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Channels</p>
+            <h2>채널별 매출 비중</h2>
+          </div>
+        </div>
+        <div id="channelBreakdown" class="bar-list"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Packages</p>
+            <h2>패키지별 매출 비중</h2>
+          </div>
+        </div>
+        <div id="packageRevenueBreakdown" class="bar-list"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Workflow</p>
+            <h2>변환 가이드</h2>
+          </div>
+        </div>
+        <div class="stack-list">
+          <article class="list-card">
+            <strong>1. 기본 변환 실행</strong>
+            <p><code>powershell -ExecutionPolicy Bypass -File apps\andong-brewing\tools\run-andong-brewing-import.ps1</code></p>
+          </article>
+          <article class="list-card">
+            <strong>2. 앱에서 불러오기</strong>
+            <p><code>최신 변환본</code> 또는 <code>월별 히스토리</code> 패널에서 바로 월 데이터를 불러올 수 있습니다.</p>
+          </article>
+          <article class="list-card">
+            <strong>3. 브라우저 직접 업로드</strong>
+            <p>엑셀 파일을 바로 올리면 최신 불러오기와 히스토리에 즉시 반영됩니다.</p>
+          </article>
+        </div>
+      </article>
+    </section>
+
+    <section class="insight-grid">
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Latest Import</p>
+            <h2>최신 변환본</h2>
+          </div>
+        </div>
+        <div id="latestImportPanel" class="stack-list"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">History</p>
+            <h2>월별 히스토리</h2>
+          </div>
+        </div>
+        <div id="importHistoryPanel" class="stack-list"></div>
+      </article>
+    </section>
+
+    <section class="insight-grid">
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">History Summary</p>
+            <h2>월별 운영 요약</h2>
+          </div>
+        </div>
+        <div id="historySummaryPanel" class="stack-list"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Month Compare</p>
+            <h2>월 비교</h2>
+          </div>
+          <div class="compare-controls">
+            <label class="field compact compare-field">
+              <span>비교 월 A</span>
+              <select id="comparisonCurrentMonth"></select>
+            </label>
+            <label class="field compact compare-field">
+              <span>비교 월 B</span>
+              <select id="comparisonPreviousMonth"></select>
+            </label>
+          </div>
+        </div>
+        <div id="historyComparePanel" class="stack-list"></div>
+      </article>
+    </section>
+
+    <section class="insight-grid">
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Product Delta</p>
+            <h2>전월 대비 매출 증감 품목</h2>
+          </div>
+        </div>
+        <div id="productRevenueDeltaPanel" class="stack-list"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header compact">
+          <div>
+            <p class="panel-eyebrow">Margin Delta</p>
+            <h2>전월 대비 마진 증감 품목</h2>
+          </div>
+        </div>
+        <div id="productMarginDeltaPanel" class="stack-list"></div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header compact">
+        <div>
+          <p class="panel-eyebrow">Product Detail</p>
+          <h2>선택 품목 월 비교 상세</h2>
+        </div>
+        <div class="action-row">
+          <button id="saveBrowserBackupButton" type="button" class="secondary">브라우저 백업 저장</button>
+          <button id="exportCurrentReportButton" type="button" class="secondary">현재 월 HTML 저장</button>
+          <button id="printCurrentReportButton" type="button" class="secondary">현재 월 인쇄 보기</button>
+          <button id="exportComparisonReportButton" type="button" class="secondary">HTML 리포트 저장</button>
+          <button id="printComparisonReportButton" type="button" class="secondary">인쇄 보기</button>
+        </div>
+      </div>
+      <div id="productCompareDetailPanel" class="stack-list"></div>
+    </section>
+  </div>
+
+  <script src="./sample-data.js"></script>
+  <script src="./sample-history.js"></script>
+  <script src="./core.js"></script>
+  <script src="./xlsx-import.js"></script>
+  <script src="./imports/import-history.js"></script>
+  <script src="./imports/latest-import.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

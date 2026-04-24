@@ -1,0 +1,5 @@
+{
+  "display_name": "Andong Brewing Planner",
+  "short_description": "월간 양조 생산, 발주, 원가, 마진을 한 화면에서 정리하는 운영 앱",
+  "default_prompt": "월간 양조 정리 데이터를 입력하고 품목별 수익성을 검토하세요."
+}

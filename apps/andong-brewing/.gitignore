@@ -1,0 +1,5 @@
+.tmp/
+archive/
+tools/__pycache__/
+imports/*.json
+!imports/2025-brew-summary-09.json
